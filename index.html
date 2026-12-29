@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Marmitaria Prata Hotel – Cardápio</title>
-<meta name="claude:search" content="Cardápio digital da Marmitaria Prata Hotel em Santarém. O hóspede escolhe os pratos, escolhe entrega no quarto ou consumo no restaurante e envia o pedido. A cozinha publica os pratos do dia em uma área de administração. Visual amarelo, azul e vermelho.">
+<meta name="claude:search" content="Cardápio digital da Marmitaria Prata Hotel em Santarém. O hóspede escolhe os pratos, escolhe entrega no endereço ou retirada no restaurante e envia o pedido. A cozinha publica os pratos do dia em uma área de administração. Visual amarelo, azul e vermelho.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800&family=Dancing+Script:wght@600&display=swap">
 <style>
 :root{--bg:#f7f7f8;--card:#fff;--ink:#16181d;--mut:#7a808b;--line:#e6e8ec;--blue:#0a2e9b;--yel:#ffc400;--red:#b8170f;--act:#3b7cff;
@@ -97,7 +97,7 @@ const S=JSON.parse(document.getElementById("state").textContent);
 const $=s=>document.querySelector(s);
 const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const brl=n=>Number(n||0).toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
-const cart={};let isAdmin=false,view="menu",art=null,form={mode:"quarto",name:"",room:"",notes:""};
+const cart={};let isAdmin=false,view="menu",art=null,form={mode:"entrega",name:"",street:"",num:"",bairro:"",notes:""};
 
 function get(k){const p=k.split(":");return p[0]=="d"?S.day[p[1]]:S.cats[p[1]]?.items[p[2]]}
 function lines(){return Object.entries(cart).filter(([k,q])=>q>0&&get(k)&&!get(k).off).map(([k,q])=>({k,q,...get(k)}))}
@@ -135,24 +135,29 @@ function sheet(){
   $("#sheet").innerHTML=`<h2>Seu pedido</h2>${ls.map(l=>`<div class="ln"><span>${l.q}× ${esc(l.n)}</span><span>${brl(l.q*l.p)}</span></div>`).join("")}
   <div class="ln tot"><span>Total</span><span>${brl(total())}</span></div>
   <fieldset><legend>Como você quer receber?</legend>
-  <label class="opt"><input type="radio" name="mode" value="quarto" ${form.mode=="quarto"?"checked":""}> Entregar no meu quarto</label>
-  <label class="opt"><input type="radio" name="mode" value="rest" ${form.mode=="rest"?"checked":""}> Vou comer no restaurante</label></fieldset>
+  <label class="opt"><input type="radio" name="mode" value="entrega" ${form.mode=="entrega"?"checked":""}> Entregar no meu endereço</label>
+  <label class="opt"><input type="radio" name="mode" value="retirar" ${form.mode=="retirar"?"checked":""}> Vou retirar no restaurante</label></fieldset>
   <label class="f">Seu nome<input id="fn" autocomplete="name" value="${esc(form.name)}"></label><div class="err" id="en"></div>
-  <div id="rw" ${form.mode=="quarto"?"":"hidden"}><label class="f">Número do quarto<input id="fr" inputmode="numeric" value="${esc(form.room)}"></label><div class="err" id="er"></div></div>
-  <label class="f">Observações (opcional)<textarea id="fo" rows="2" placeholder="Ex.: sem cebola">${esc(form.notes)}</textarea></label>
+  <div id="rw" ${form.mode=="entrega"?"":"hidden"}>
+   <label class="f">Rua<input id="fs" autocomplete="street-address" value="${esc(form.street)}"></label><div class="err" id="es"></div>
+   <label class="f">Número<input id="fu" value="${esc(form.num)}" placeholder="Ex.: 120 ou S/N"></label><div class="err" id="eu"></div>
+   <label class="f">Bairro<input id="fb" value="${esc(form.bairro)}"></label><div class="err" id="eb"></div>
+  </div>
+  <label class="f">Observações (opcional)<textarea id="fo" rows="2" placeholder="Ex.: sem cebola, ponto de referência">${esc(form.notes)}</textarea></label>
   <button class="btn" id="send">Enviar pedido</button><button class="btn sec" id="cl">Continuar escolhendo</button>`;
-  const sync=()=>{form.name=$("#fn").value;form.room=$("#fr")?.value||"";form.notes=$("#fo").value};
-  ["fn","fr","fo"].forEach(i=>$("#"+i).oninput=sync);
-  document.querySelectorAll("[name=mode]").forEach(r=>r.onchange=()=>{sync();form.mode=r.value;$("#rw").hidden=form.mode!="quarto"});
+  const sync=()=>{form.name=$("#fn").value;form.street=$("#fs").value;form.num=$("#fu").value;form.bairro=$("#fb").value;form.notes=$("#fo").value};
+  ["fn","fs","fu","fb","fo"].forEach(i=>$("#"+i).oninput=sync);
+  document.querySelectorAll("[name=mode]").forEach(r=>r.onchange=()=>{sync();form.mode=r.value;$("#rw").hidden=form.mode!="entrega"});
   $("#cl").onclick=()=>$("#dlg").close();$("#send").onclick=send;
 }
 function send(){
-  const n=$("#fn").value.trim(),r=$("#fr").value.trim(),o=$("#fo").value.trim(),q=form.mode=="quarto";
-  $("#en").textContent=n?"":"Informe seu nome.";$("#er").textContent=q&&!r?"Informe o número do quarto.":"";
-  if(!n||(q&&!r))return;
-  const m=["*Novo pedido – Marmitaria Prata Hotel*","",`Cliente: ${n}`,q?`Entrega: no quarto ${r}`:"Consumo: no restaurante","",...lines().map(l=>`${l.q}× ${l.n} – ${brl(l.q*l.p)}`),"",`Total: ${brl(total())}`,o?`Obs.: ${o}`:""].join("\n");
+  const v=i=>$("#"+i).value.trim(),n=v("fn"),st=v("fs"),nu=v("fu"),ba=v("fb"),o=v("fo"),e=form.mode=="entrega";
+  $("#en").textContent=n?"":"Informe seu nome.";
+  $("#es").textContent=e&&!st?"Informe a rua.":"";$("#eu").textContent=e&&!nu?"Informe o número.":"";$("#eb").textContent=e&&!ba?"Informe o bairro.":"";
+  if(!n||(e&&(!st||!nu||!ba)))return;
+  const m=["*Novo pedido – Marmitaria Prata Hotel*","",`Cliente: ${n}`,e?`Entrega: ${st}, ${nu} – Bairro ${ba}`:"Retirada no restaurante","",...lines().map(l=>`${l.q}× ${l.n} – ${brl(l.q*l.p)}`),"",`Total: ${brl(total())}`,o?`Obs.: ${o}`:""].join("\n");
   const url=`https://wa.me/${S.wa}?text=${encodeURIComponent(m)}`;
-  $("#sheet").innerHTML=`<h2>Pedido pronto</h2><p>${q?`Será entregue no quarto ${esc(r)}.`:"Será servido no restaurante."} Toque abaixo para enviar à cozinha.</p><a class="btn" href="${url}" target="_blank" rel="noopener">Enviar pelo WhatsApp</a><button class="btn sec" id="nw">Fazer novo pedido</button>`;
+  $("#sheet").innerHTML=`<h2>Pedido pronto</h2><p>${e?`Será entregue em ${esc(st)}, ${esc(nu)} – ${esc(ba)}.`:"Você vai retirar no restaurante."} Toque abaixo para enviar à cozinha.</p><a class="btn" href="${url}" target="_blank" rel="noopener">Enviar pelo WhatsApp</a><button class="btn sec" id="nw">Fazer novo pedido</button>`;
   $("#nw").onclick=()=>{Object.keys(cart).forEach(k=>delete cart[k]);$("#dlg").close();render()};
 }
 

@@ -1,0 +1,128 @@
+{
+ "wa": "93994220212",
+ "notice": "Prezado cliente, nosso cardápio tem pratos à la carte com tempo de preparo e entrega de até 60 min.",
+ "day": [],
+ "cats": [
+  {
+   "name": "Entradas e Petiscos",
+   "items": [
+    {
+     "n": "Filé com Fritas",
+     "d": "filé mignon em cubos e fritas, farofa e molho rosê",
+     "p": 50
+    },
+    {
+     "n": "Porção de Batata",
+     "d": "servido ao molho rosê",
+     "p": 25
+    },
+    {
+     "n": "Porção de Banana à Milanesa",
+     "d": "",
+     "p": 25
+    }
+   ]
+  },
+  {
+   "name": "Carnes",
+   "items": [
+    {
+     "n": "Filé à Parmegiana",
+     "d": "filé mignon, arroz branco, purê e farofa",
+     "p": 60
+    },
+    {
+     "n": "Filé a Cavalo",
+     "d": "filé mignon, ovo, batata frita, arroz branco e farofa",
+     "p": 55
+    },
+    {
+     "n": "Filé à Milanesa",
+     "d": "filé mignon empanado, servido com arroz branco, purê de batata e farofa",
+     "p": 50
+    },
+    {
+     "n": "Filé Delícia do Prata",
+     "d": "filé mignon coberto com queijo mussarela, servido com batata frita, arroz branco e farofa",
+     "p": 60
+    },
+    {
+     "n": "Picanha à Moda da Casa (200g) PROMOÇÃO",
+     "d": "acompanha arroz branco (baião se disponível), batata frita e farofa",
+     "p": 60
+    },
+    {
+     "n": "Contrafilé na Chapa",
+     "d": "acompanha arroz branco, purê de batata, feijão, salada e farofa",
+     "p": 35
+    }
+   ]
+  },
+  {
+   "name": "Aves",
+   "items": [
+    {
+     "n": "Filé de Frango ao Molho de Laranja ou Maracujá",
+     "d": "filé de frango, molho de laranja ou maracujá, servido com batata sauté, arroz branco e farofa",
+     "p": 40
+    },
+    {
+     "n": "Filé de Frango Grelhado",
+     "d": "filé de frango, servido com legumes salteados na manteiga, arroz branco e farofa",
+     "p": 35
+    },
+    {
+     "n": "Filé de Frango à Milanesa",
+     "d": "filé de frango empanado, servido com arroz branco, purê de batata e farofa",
+     "p": 40
+    }
+   ]
+  },
+  {
+   "name": "Peixes (Pirarucu)",
+   "items": [
+    {
+     "n": "Filé de Peixe à Moda da Casa",
+     "d": "empanado, ao molho de tomate, coberto com queijo mussarela, servido com purê, arroz branco, salada e farofa",
+     "p": 50
+    },
+    {
+     "n": "Filé de Peixe Grelhado com Legumes Cozidos",
+     "d": "servido com arroz branco e farofa",
+     "p": 35
+    }
+   ]
+  },
+  {
+   "name": "Caldos",
+   "items": []
+  },
+  {
+   "name": "Outros",
+   "items": [
+    {
+     "n": "Espaguete ao Alho e Óleo",
+     "d": "",
+     "p": 25
+    },
+    {
+     "n": "Omelete",
+     "d": "",
+     "p": 20
+    }
+   ]
+  },
+  {
+   "name": "Porções Adicionais",
+   "items": []
+  },
+  {
+   "name": "Saladas",
+   "items": []
+  },
+  {
+   "name": "Bebidas",
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marmitaria Prata Hotel – Cardápio</title>
+<meta name="claude:search" content="Cardápio digital da Marmitaria Prata Hotel em Santarém. O hóspede escolhe os pratos, escolhe entrega no quarto ou consumo no restaurante e envia o pedido. A cozinha publica os pratos do dia em uma área de administração. Visual amarelo, azul e vermelho.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800&family=Dancing+Script:wght@600&display=swap">
+<style>
+:root{--bg:#f7f7f8;--card:#fff;--ink:#16181d;--mut:#7a808b;--line:#e6e8ec;--blue:#0a2e9b;--yel:#ffc400;--red:#b8170f;--act:#3b7cff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101319;--card:#1a1f28;--ink:#f1f3f6;--mut:#9aa1ad;--line:#2a313c;--blue:#8fb0ff;--act:#7fa8ff}}
+:root[data-theme="dark"]{--bg:#101319;--card:#1a1f28;--ink:#f1f3f6;--mut:#9aa1ad;--line:#2a313c;--blue:#8fb0ff;--act:#7fa8ff}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.45 Poppins,system-ui,sans-serif;padding-bottom:96px}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;background:var(--card);min-height:100vh;box-shadow:0 0 0 1px var(--line)}
+.hero{background:var(--red);padding:26px 18px;position:relative}
+.hero .band{background:var(--yel);border-radius:6px;padding:22px 12px 34px;text-align:center}
+.hero .logo{display:inline-grid;place-items:center;width:58px;height:58px;border-radius:50%;border:4px solid #0a2e9b;background:linear-gradient(135deg,#f4f4f4,#a9a9a9);color:#0a2e9b;font-weight:800;font-size:30px}
+.hero h1{margin:6px 0 0;font:800 clamp(44px,12vw,78px)/.95 Poppins;color:#0a2e9b;letter-spacing:.01em}
+.hero .script{font:600 clamp(26px,7vw,40px) "Dancing Script",cursive;color:#fff;text-shadow:0 0 12px #fff8,0 2px 0 #b8170f;margin-top:-14px;transform:rotate(-4deg)}
+.info{padding:18px 18px 4px}
+.info h2{margin:0;font-size:22px;font-weight:600}
+.info p{margin:4px 0 0;color:var(--mut)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);z-index:5;border-bottom:1px solid var(--line);display:flex;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;background:none;border:0;border-bottom:3px solid transparent;padding:16px 18px;font-size:15px;white-space:nowrap}
+nav button.on{color:var(--act);border-color:var(--act)}
+nav button.adm{color:var(--red);font-weight:600;margin-left:auto}
+section h2{margin:0;padding:22px 18px 12px;font-size:22px;font-weight:600}
+.item{display:flex;gap:14px;justify-content:space-between;padding:16px 18px;border-top:1px solid var(--line)}
+.item.off{opacity:.5}
+.item h3{margin:0;font-size:16px;font-weight:500}
+.item p{margin:3px 0 8px;color:var(--mut);font-size:14px}
+.pr{font-weight:600}
+.side{display:flex;flex-direction:column;align-items:flex-end;gap:10px;flex:none}
+.tile{width:96px;height:80px;border-radius:12px;background:linear-gradient(135deg,var(--yel),#ff8a00);display:grid;place-items:center;font:800 26px Poppins;color:var(--blue);text-align:center}
+.q{display:flex;align-items:center;gap:10px}
+.q button{width:34px;height:34px;border-radius:50%;border:2px solid var(--blue);background:none;color:var(--blue);font-weight:700;font-size:18px;line-height:1}
+.q .add{width:auto;padding:0 16px;border-radius:99px;font-size:14px}
+.q span{min-width:16px;text-align:center;font-weight:600}
+.hoje{margin:16px 18px 0;border-radius:16px;background:var(--yel);color:#1a1300;overflow:hidden;box-shadow:0 6px 0 var(--red)}
+.hoje h2{padding:16px 16px 4px;color:var(--blue);font-weight:800}
+.hoje .item{border-color:#0002;padding:12px 16px}
+.hoje .item p{color:#4a3f00}
+.hoje .q button{border-color:var(--blue);color:var(--blue)}
+.tile img{width:100%;height:100%;object-fit:cover;border-radius:12px}.ph{grid-column:1/-1;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.ph img{width:56px;height:46px;object-fit:cover;border-radius:8px}
+.sold{font-size:12px;font-weight:600;color:var(--red)}
+#bar{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:none;z-index:8;background:linear-gradient(transparent,var(--bg) 40%)}
+#bar button{display:flex;justify-content:space-between;width:100%;max-width:728px;margin:0 auto;background:var(--blue);color:#fff;border:0;border-radius:14px;padding:16px 20px;font-weight:600;box-shadow:0 6px 18px #0a2e9b66}
+dialog{border:0;border-radius:18px 18px 0 0;padding:0;width:100%;max-width:560px;margin:auto auto 0;background:var(--card);color:var(--ink);max-height:92vh}
+dialog::backdrop{background:#0008}
+.sheet{padding:20px;overflow:auto;max-height:92vh}
+.sheet h2{margin:0 0 8px;padding:0}
+.ln{display:flex;justify-content:space-between;gap:10px;padding:6px 0}
+.tot{border-top:1px solid var(--line);margin-top:6px;padding-top:10px;font-weight:600}
+fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom:8px}
+.opt{display:flex;gap:10px;align-items:center;border:2px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px;cursor:pointer}
+.opt:has(input:checked){border-color:var(--blue);background:#0a2e9b14}
+.f{display:block;margin-top:14px;font-weight:500;font-size:14px}
+.f input,.f textarea,.f select,.row input{width:100%;margin-top:6px;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.err{color:var(--red);font-size:13px;min-height:1.2em}
+.btn{display:block;width:100%;margin-top:16px;padding:15px;border:0;border-radius:12px;background:var(--blue);color:#fff;font-weight:600;text-align:center;text-decoration:none}
+.btn.sec{background:none;color:var(--mut);margin-top:4px}
+.btn.sm{width:auto;display:inline-block;padding:9px 14px;margin:8px 8px 0 0;font-size:14px}
+.adm-box{padding:18px}
+.adm-box h2{padding:18px 0 8px}
+.row{display:grid;grid-template-columns:1.3fr 1.8fr 80px auto auto;gap:8px;align-items:center;margin-bottom:10px;padding:10px;border:1px solid var(--line);border-radius:12px}
+.row input{margin:0}
+.row label{font-size:12px;white-space:nowrap}
+.del{border:0;background:none;color:var(--red);font-size:20px}
+.note{background:#ffc40033;border-radius:10px;padding:10px 12px;font-size:14px}
+@media(max-width:560px){.row{grid-template-columns:1fr 80px}.row .d{grid-column:1/-1}.tile{width:84px;height:72px}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<div id="bar"><button id="open"><span id="cnt"></span><span id="sum"></span></button></div>
+<dialog id="dlg"><div class="sheet" id="sheet"></div></dialog>
+
+<script id="state" type="application/json">{"wa":"5593999999999","notice":"Prezado cliente, nosso cardápio tem pratos à la carte com tempo de preparo e entrega de até 60 min.","day":[],"cats":[
+{"name":"Entradas e Petiscos","items":[{"n":"Filé com Fritas","d":"filé mignon em cubos e fritas, farofa e molho rosê","p":50},{"n":"Porção de Batata","d":"servido ao molho rosê","p":25},{"n":"Porção de Banana à Milanesa","d":"","p":25}]},
+{"name":"Carnes","items":[{"n":"Filé à Parmegiana","d":"filé mignon, arroz branco, purê e farofa","p":60},{"n":"Filé a Cavalo","d":"filé mignon, ovo, batata frita, arroz branco e farofa","p":55},{"n":"Filé à Milanesa","d":"filé mignon empanado, servido com arroz branco, purê de batata e farofa","p":50},{"n":"Filé Delícia do Prata","d":"filé mignon coberto com queijo mussarela, servido com batata frita, arroz branco e farofa","p":60},{"n":"Picanha à Moda da Casa (200g) PROMOÇÃO","d":"acompanha arroz branco (baião se disponível), batata frita e farofa","p":60},{"n":"Contrafilé na Chapa","d":"acompanha arroz branco, purê de batata, feijão, salada e farofa","p":35}]},
+{"name":"Aves","items":[{"n":"Filé de Frango ao Molho de Laranja ou Maracujá","d":"filé de frango, molho de laranja ou maracujá, servido com batata sauté, arroz branco e farofa","p":40},{"n":"Filé de Frango Grelhado","d":"filé de frango, servido com legumes salteados na manteiga, arroz branco e farofa","p":35},{"n":"Filé de Frango à Milanesa","d":"filé de frango empanado, servido com arroz branco, purê de batata e farofa","p":40}]},
+{"name":"Peixes (Pirarucu)","items":[{"n":"Filé de Peixe à Moda da Casa","d":"empanado, ao molho de tomate, coberto com queijo mussarela, servido com purê, arroz branco, salada e farofa","p":50},{"n":"Filé de Peixe Grelhado com Legumes Cozidos","d":"servido com arroz branco e farofa","p":35}]},
+{"name":"Caldos","items":[]},
+{"name":"Outros","items":[{"n":"Espaguete ao Alho e Óleo","d":"","p":25},{"n":"Omelete","d":"","p":20}]},
+{"name":"Porções Adicionais","items":[]},
+{"name":"Saladas","items":[]},{"name":"Bebidas","items":[]}]}</script>
+
+<script>
+const SRC="<!DOCTYPE html>\n"+document.documentElement.outerHTML; // cópia limpa, antes de desenhar
+const S=JSON.parse(document.getElementById("state").textContent);
+const $=s=>document.querySelector(s);
+const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const brl=n=>Number(n||0).toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const cart={};let isAdmin=false,view="menu",art=null,form={mode:"quarto",name:"",room:"",notes:""};
+
+function get(k){const p=k.split(":");return p[0]=="d"?S.day[p[1]]:S.cats[p[1]]?.items[p[2]]}
+function lines(){return Object.entries(cart).filter(([k,q])=>q>0&&get(k)&&!get(k).off).map(([k,q])=>({k,q,...get(k)}))}
+const total=()=>lines().reduce((s,l)=>s+l.q*l.p,0);
+
+function itemHTML(k,it,tile){
+  const q=cart[k]||0;
+  const ctl=it.off?`<span class="sold">Esgotado</span>`:q?`<div class="q"><button data-k="${k}" data-d="-1" aria-label="Remover um">−</button><span>${q}</span><button data-k="${k}" data-d="1" aria-label="Adicionar um">+</button></div>`:`<div class="q"><button class="add" data-k="${k}" data-d="1">Adicionar</button></div>`;
+  return `<div class="item ${it.off?"off":""}"><div><h3>${esc(it.n)}</h3>${it.d?`<p>(${esc(it.d)})</p>`:"<p></p>"}<span class="pr">${brl(it.p)}</span></div><div class="side">${tile||it.img?`<div class="tile">${(it._pv||it.img)?`<img src="${esc(it._pv||it.img)}" alt="" loading="lazy">`:esc(it.n.slice(0,1))}</div>`:""}${ctl}</div></div>`;
+}
+function render(){
+  const cats=S.cats.map((c,i)=>({c,i})).filter(x=>x.c.items.length);
+  const hasDay=S.day.length>0;
+  $("#app").innerHTML=`<div class="hero">${S.logo?`<div class="band" style="padding:14px"><img src="${esc(S._pv||S.logo)}" alt="Marmitaria Prata Hotel" style="max-width:100%;max-height:150px;object-fit:contain"></div>`:`<div class="band"><div class="logo">P</div><h1>PRATA</h1></div><div class="script" style="text-align:center">Marmitaria</div>`}</div>
+  <div class="info"><h2>Marmitaria Prata Hotel</h2><p>${esc(S.notice)}</p></div>
+  <nav id="nav">${hasDay?`<button data-go="hoje" class="on">Prato do dia</button>`:""}${cats.map((x,j)=>`<button data-go="c${x.i}" class="${!hasDay&&j==0?"on":""}">${esc(x.c.name)}</button>`).join("")}<button class="adm" data-view="admin">${view=="admin"?"Ver cardápio":"Admin"}</button></nav>
+  <div id="body"></div>`;
+  $("#body").innerHTML=view=="admin"?adminHTML():
+   (hasDay?`<div class="hoje" id="hoje"><h2>Prato do dia</h2>${S.day.map((it,i)=>itemHTML("d:"+i,it,false)).join("")}</div>`:"")+
+   cats.map(x=>`<section id="c${x.i}"><h2>${esc(x.c.name)}</h2>${x.c.items.map((it,j)=>itemHTML(`c:${x.i}:${j}`,it,true)).join("")}</section>`).join("");
+  bar();
+}
+function bar(){const n=lines().reduce((s,l)=>s+l.q,0);$("#bar").style.display=n&&view=="menu"?"block":"none";$("#cnt").textContent=`Ver pedido (${n} ${n==1?"item":"itens"})`;$("#sum").textContent=brl(total())}
+
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.d){const k=b.dataset.k;cart[k]=Math.max(0,(cart[k]||0)+ +b.dataset.d);render();if($("#dlg").open)sheet()}
+  else if(b.dataset.go){document.querySelectorAll("#nav button").forEach(x=>x.classList.toggle("on",x==b));document.getElementById(b.dataset.go)?.scrollIntoView({behavior:"smooth"})}
+  else if(b.dataset.view){toggleAdmin()}
+});
+$("#open").onclick=()=>{sheet();$("#dlg").showModal()};
+
+function sheet(){
+  const ls=lines();if(!ls.length){$("#dlg").close();return}
+  $("#sheet").innerHTML=`<h2>Seu pedido</h2>${ls.map(l=>`<div class="ln"><span>${l.q}× ${esc(l.n)}</span><span>${brl(l.q*l.p)}</span></div>`).join("")}
+  <div class="ln tot"><span>Total</span><span>${brl(total())}</span></div>
+  <fieldset><legend>Como você quer receber?</legend>
+  <label class="opt"><input type="radio" name="mode" value="quarto" ${form.mode=="quarto"?"checked":""}> Entregar no meu quarto</label>
+  <label class="opt"><input type="radio" name="mode" value="rest" ${form.mode=="rest"?"checked":""}> Vou comer no restaurante</label></fieldset>
+  <label class="f">Seu nome<input id="fn" autocomplete="name" value="${esc(form.name)}"></label><div class="err" id="en"></div>
+  <div id="rw" ${form.mode=="quarto"?"":"hidden"}><label class="f">Número do quarto<input id="fr" inputmode="numeric" value="${esc(form.room)}"></label><div class="err" id="er"></div></div>
+  <label class="f">Observações (opcional)<textarea id="fo" rows="2" placeholder="Ex.: sem cebola">${esc(form.notes)}</textarea></label>
+  <button class="btn" id="send">Enviar pedido</button><button class="btn sec" id="cl">Continuar escolhendo</button>`;
+  const sync=()=>{form.name=$("#fn").value;form.room=$("#fr")?.value||"";form.notes=$("#fo").value};
+  ["fn","fr","fo"].forEach(i=>$("#"+i).oninput=sync);
+  document.querySelectorAll("[name=mode]").forEach(r=>r.onchange=()=>{sync();form.mode=r.value;$("#rw").hidden=form.mode!="quarto"});
+  $("#cl").onclick=()=>$("#dlg").close();$("#send").onclick=send;
+}
+function send(){
+  const n=$("#fn").value.trim(),r=$("#fr").value.trim(),o=$("#fo").value.trim(),q=form.mode=="quarto";
+  $("#en").textContent=n?"":"Informe seu nome.";$("#er").textContent=q&&!r?"Informe o número do quarto.":"";
+  if(!n||(q&&!r))return;
+  const m=["*Novo pedido – Marmitaria Prata Hotel*","",`Cliente: ${n}`,q?`Entrega: no quarto ${r}`:"Consumo: no restaurante","",...lines().map(l=>`${l.q}× ${l.n} – ${brl(l.q*l.p)}`),"",`Total: ${brl(total())}`,o?`Obs.: ${o}`:""].join("\n");
+  const url=`https://wa.me/${S.wa}?text=${encodeURIComponent(m)}`;
+  $("#sheet").innerHTML=`<h2>Pedido pronto</h2><p>${q?`Será entregue no quarto ${esc(r)}.`:"Será servido no restaurante."} Toque abaixo para enviar à cozinha.</p><a class="btn" href="${url}" target="_blank" rel="noopener">Enviar pelo WhatsApp</a><button class="btn sec" id="nw">Fazer novo pedido</button>`;
+  $("#nw").onclick=()=>{Object.keys(cart).forEach(k=>delete cart[k]);$("#dlg").close();render()};
+}
+
+/* ---------- ADMIN ---------- */
+function rowHTML(path,it){
+  return `<div class="row" data-p="${path}"><input data-f="n" value="${esc(it.n)}" placeholder="Nome" aria-label="Nome"><input class="d" data-f="d" value="${esc(it.d)}" placeholder="Descrição" aria-label="Descrição"><input data-f="p" inputmode="decimal" value="${it.p}" aria-label="Preço"><label><input type="checkbox" data-f="off" ${it.off?"checked":""} style="width:auto"> Esgotado</label><button class="del" data-del="${path}" aria-label="Excluir">✕</button><div class="ph">${(it._pv||it.img)?`<img src="${esc(it._pv||it.img)}" alt="">`:""}<label class="btn sm" style="margin:0">${it.img?"Trocar foto":"Adicionar foto"}<input type="file" accept="image/*" data-ph="${path}" hidden></label>${it.img?`<button class="btn sm sec" style="margin:0;width:auto" data-rmph="${path}">Remover foto</button>`:""}</div></div>`;
+}
+function adminHTML(){
+  return `<div class="adm-box"><p class="note">Altere o que precisar e toque em <b>Salvar alterações</b>. Os clientes veem a nova versão na hora.</p>
+  <h2>Prato do dia</h2>${S.day.map((it,i)=>rowHTML("d:"+i,it)).join("")||"<p>Nenhum prato do dia.</p>"}
+  <button class="btn sm" data-add="d">+ Prato do dia</button>
+  <h2>Cardápio</h2>${S.cats.map((c,ci)=>`<div class="ph" style="margin-top:14px"><input data-cn="${ci}" value="${esc(c.name)}" aria-label="Nome da categoria" style="flex:1;min-width:0;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-weight:600">${c.items.length?"":`<button class="del" data-delcat="${ci}" aria-label="Excluir categoria">✕</button>`}</div>${c.items.map((it,j)=>rowHTML(`c:${ci}:${j}`,it)).join("")}<button class="btn sm" data-add="c:${ci}">+ Item em ${esc(c.name)}</button>`).join("")}
+  <button class="btn sm" data-addcat="1">+ Nova categoria</button><h2>Geral</h2><div class="ph">${S.logo?`<img src="${esc(S._pv||S.logo)}" alt="" style="width:90px;height:56px;object-fit:contain">`:""}<label class="btn sm" style="margin:0">${S.logo?"Trocar logo do topo":"Adicionar logo do topo"}<input type="file" accept="image/*" data-ph="logo" hidden></label>${S.logo?`<button class="btn sm sec" style="margin:0;width:auto" data-rmph="logo">Remover logo</button>`:""}</div><label class="f">WhatsApp da cozinha (com DDI e DDD)<input id="wa" value="${esc(S.wa)}"></label>
+  <label class="f">Aviso no topo<textarea id="nt" rows="2">${esc(S.notice)}</textarea></label>
+  <button class="btn" id="pub">Salvar alterações</button><div class="err" id="pm"></div><button class="btn sec" id="out">Sair da área da cozinha</button></div>`;
+}
+document.addEventListener("change",e=>{
+  if(e.target.dataset.ph){handlePhoto(e.target);return}
+  if(e.target.dataset.cn!==undefined){S.cats[e.target.dataset.cn].name=e.target.value;return}
+  const f=e.target.dataset.f,row=e.target.closest(".row");
+  if(f&&row){const it=get(row.dataset.p);it[f]=f=="p"?parseFloat(String(e.target.value).replace(",","."))||0:f=="off"?e.target.checked:e.target.value;if(!it.off)delete it.off}
+  if(e.target.id=="wa")S.wa=e.target.value.replace(/\D/g,"");
+  if(e.target.id=="nt")S.notice=e.target.value;
+});
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.add){const a=b.dataset.add.split(":"),it={n:"Novo prato",d:"",p:0};(a[0]=="d"?S.day:S.cats[a[1]].items).push(it);render()}
+  if(b.dataset.del){const p=b.dataset.del.split(":");(p[0]=="d"?S.day:S.cats[p[1]].items).splice(p[0]=="d"?p[1]:p[2],1);render()}
+  if(b.dataset.rmph){const q=b.dataset.rmph;if(q=="logo"){delete S.logo;delete S._pv}else{const it=get(q);delete it.img;delete it._pv}keep()}
+  if(b.dataset.addcat){S.cats.push({name:"Nova categoria",items:[]});keep()}
+  if(b.dataset.delcat){S.cats.splice(+b.dataset.delcat,1);keep()}
+  if(b.id=="pub")publish();
+  if(b.id=="out"){token=null;isAdmin=false;view="menu";render()}
+});
+// ===== CONFIGURAÇÃO DO GITHUB =====
+const GH={owner:"AssisAntonio17",repo:"marmitaria-prata-hotel",file:"menu.json",enc:"COLE_AQUI"};
+// ==================================
+let token=null;
+const te=new TextEncoder(),td=new TextDecoder();
+const b64=u=>btoa(String.fromCharCode(...u)),ub64=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0));
+async function ckey(pw,salt){const m=await crypto.subtle.importKey("raw",te.encode(pw),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt,iterations:200000,hash:"SHA-256"},m,{name:"AES-GCM",length:256},false,["encrypt","decrypt"])}
+async function lock(txt,pw){const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));const ct=new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv},await ckey(pw,salt),te.encode(txt)));return b64(new Uint8Array([...salt,...iv,...ct]))}
+async function unlock(c,pw){const u=ub64(c);return td.decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:u.slice(16,28)},await ckey(pw,u.slice(0,16)),u.slice(28)))}
+
+function keep(){const y=scrollY;render();scrollTo(0,y)}
+function shrink(file,max){return new Promise((ok,no)=>{const im=new Image(),u=URL.createObjectURL(file);im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL("image/jpeg",0.8))};im.onerror=no;im.src=u})}
+async function handlePhoto(inp){
+  const f=inp.files[0];if(!f)return;const q=inp.dataset.ph,m=$("#pm");
+  m.textContent="Enviando foto…";
+  try{
+    const url=await shrink(f,700),name="fotos/"+Date.now()+".jpg";
+    const r=await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${name}`,{method:"PUT",headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json"},body:JSON.stringify({message:"Adiciona foto",content:url.split(",")[1]})});
+    if(!r.ok)throw 0;
+    if(q=="logo"){S.logo=name;S._pv=url}else{const it=get(q);it.img=name;it._pv=url}
+    keep();$("#pm").textContent="Foto enviada. Toque em Salvar alterações para publicar.";
+  }catch(e){m.textContent="Não foi possível enviar a foto."}
+}
+async function publish(){
+  const m=$("#pm");m.textContent="Salvando…";
+  const api=`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${GH.file}`,h={Authorization:"Bearer "+token,Accept:"application/vnd.github+json"};
+  try{
+    let sha;const g=await fetch(api,{headers:h});if(g.ok)sha=(await g.json()).sha;
+    const body={message:"Atualiza cardápio",content:btoa(unescape(encodeURIComponent(JSON.stringify(S,(k,v)=>k=="_pv"?undefined:v,1)))),...(sha?{sha}:{})};
+    const r=await fetch(api,{method:"PUT",headers:h,body:JSON.stringify(body)});
+    m.textContent=r.ok?"Salvo! Os clientes veem a mudança em 1 a 2 minutos.":"Não foi possível salvar (erro "+r.status+").";
+  }catch(e){m.textContent="Sem conexão. Tente de novo."}
+}
+function toggleAdmin(){
+  if(view=="admin"){view="menu";render();return}
+  if(isAdmin){view="admin";render();return}
+  loginSheet();
+}
+function loginSheet(){
+  const ok=!GH.enc.startsWith("COLE");
+  $("#sheet").innerHTML=`<h2>Área da cozinha</h2>`+(ok?`<label class="f">Senha<input id="lp" type="password" inputmode="numeric" autocomplete="current-password"></label><div class="err" id="lm"></div><button class="btn" id="lg">Entrar</button>`:`<p>A senha ainda não foi configurada. Abra o endereço do cardápio com <b>?setup</b> no final e siga as instruções.</p>`)+`<button class="btn sec" id="lc">Fechar</button>`;
+  $("#dlg").showModal();$("#lc").onclick=()=>$("#dlg").close();
+  if(ok){const go=async()=>{$("#lm").textContent="";try{token=await unlock(GH.enc,$("#lp").value);isAdmin=true;view="admin";$("#dlg").close();render()}catch(e){$("#lm").textContent="Senha incorreta."}};$("#lg").onclick=go;$("#lp").onkeydown=e=>{if(e.key=="Enter")go()};$("#lp").focus()}
+}
+async function loadRemote(){
+  try{const r=await fetch(GH.file+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const d=await r.json();Object.keys(S).forEach(k=>delete S[k]);Object.assign(S,d);if(view!="admin")render()}catch(e){}
+}
+function setupUI(){
+  $("#app").innerHTML=`<div class="adm-box"><h2>Configurar a senha da cozinha</h2><p class="note">Esta página só prepara o código secreto. Nada sai do seu aparelho.</p>
+  <label class="f">Token do GitHub (começa com github_pat_)<input id="st" autocomplete="off"></label>
+  <label class="f">Senha que a cozinha vai usar<input id="sp" autocomplete="off"></label>
+  <button class="btn" id="sg">Gerar código</button>
+  <label class="f">Código gerado (copie tudo)<textarea id="so" rows="6" readonly></textarea></label></div>`;
+  $("#sg").onclick=async()=>{const t=$("#st").value.trim(),p=$("#sp").value;if(!t||!p){$("#so").value="Preencha o token e a senha.";return}$("#so").value=await lock(t,p)};
+}
+if(location.search.includes("setup"))setupUI();else{render();loadRemote()}
+</script>
+</body>
+</html>
